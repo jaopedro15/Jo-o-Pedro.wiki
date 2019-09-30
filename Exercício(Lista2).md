@@ -1,4 +1,3 @@
-# Questão 1
 
 #include <stdio.h>
  
