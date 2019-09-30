@@ -25,7 +25,7 @@ int main()
     gets(frase);
     for ( i = 0; i < strlen(frase);i++)
     {
-    // Verifica se o caracter atual é diferente de espaço, so for, seta estado como true, para que o proximo espaço que existir, ele conte uma palavra.
+    
     if ( frase[i] != 32)
         estado = true;
         if ( frase[i] == 32 && estado == true)
